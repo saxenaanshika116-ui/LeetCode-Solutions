@@ -24,4 +24,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0006-zigzag-conversion](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0006-zigzag-conversion) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
