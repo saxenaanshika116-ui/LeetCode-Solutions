@@ -24,8 +24,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0006-zigzag-conversion](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0006-zigzag-conversion) |
+| [0010-regular-expression-matching](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 ## Math
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0009-palindrome-number) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0010-regular-expression-matching](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
+## Recursion
+|  |
+| ------- |
+| [0010-regular-expression-matching](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 <!---LeetCode Topics End-->
