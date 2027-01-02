@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0051-n-queens) |
 | [0066-plus-one](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [1672-richest-customer-wealth](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
 |  |
 | ------- |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0037-sudoku-solver) |
+| [1672-richest-customer-wealth](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
 ## Algorithm X
 |  |
 | ------- |
