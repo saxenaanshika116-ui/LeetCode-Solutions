@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0037-sudoku-solver](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0037-sudoku-solver) |
+| [1796-second-largest-digit-in-a-string](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Binary Search
 |  |
 | ------- |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0412-fizz-buzz](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
+| [1796-second-largest-digit-in-a-string](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Math
 |  |
 | ------- |
