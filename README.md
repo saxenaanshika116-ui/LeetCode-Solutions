@@ -34,11 +34,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0006-zigzag-conversion](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0006-zigzag-conversion) |
 | [0010-regular-expression-matching](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0412-fizz-buzz](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 ## Math
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0066-plus-one) |
+| [0412-fizz-buzz](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -85,4 +87,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0201-bitwise-and-of-numbers-range](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0201-bitwise-and-of-numbers-range) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
