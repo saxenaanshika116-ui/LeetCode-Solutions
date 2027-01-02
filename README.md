@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0051-n-queens) |
 | [0066-plus-one](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0217-contains-duplicate](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [1672-richest-customer-wealth](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
 |  |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0037-sudoku-solver](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0037-sudoku-solver) |
+| [0217-contains-duplicate](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [1796-second-largest-digit-in-a-string](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Binary Search
 |  |
@@ -95,4 +97,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
