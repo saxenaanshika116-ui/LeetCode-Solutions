@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/1920-build-array-from-permutation) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 ## Hash Table
 |  |
 | ------- |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0037-sudoku-solver) |
 | [0217-contains-duplicate](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [1796-second-largest-digit-in-a-string](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 ## Binary Search
 |  |
 | ------- |
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [1796-second-largest-digit-in-a-string](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 ## Math
 |  |
 | ------- |
@@ -112,4 +115,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
+## Counting
+|  |
+| ------- |
+| [2085-count-common-words-with-one-occurrence](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 <!---LeetCode Topics End-->
