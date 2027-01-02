@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0006-zigzag-conversion](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0006-zigzag-conversion) |
 | [0010-regular-expression-matching](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0344-reverse-string](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [1796-second-largest-digit-in-a-string](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Math
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0344-reverse-string](https://github.com/saxenaanshika116-ui/LeetCode-Solutions/tree/master/0344-reverse-string) |
 ## Sliding Window
 |  |
 | ------- |
